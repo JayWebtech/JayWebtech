@@ -12,9 +12,9 @@ Full-Stack Developer building AI, Web3, and developer tools.
   *Next.js · TypeScript*  
   https://github.com/JayWebtech/crative
 
-- **Startup Graveyard** — Interactive 3D memorial for failed startups  
-  *Next.js · Three.js*  
-  https://startup-graveyard.xyz/
+- **Openclay** — Free, open-source, self-hostable session recording and heatmaps: an alternative to Microsoft Clarity that keeps your visitors' data on your own server.
+  *Next.js · Typescript*  
+  https://openclay.up.railway.app/
 
 - **Clutch** — Livestreaming with audience challenges and on-chain betting  
   https://github.com/JayWebtech/clutch
